@@ -1,0 +1,8 @@
+{
+  "java.project.sourcePaths": [
+    "Exercise3_MultipleInheritance/src",
+    "Soal5_Interface/src"
+  ],
+  "java.project.outputPath": "bin",
+  "java.configuration.checkProjectSettingsExclusions": false
+}
